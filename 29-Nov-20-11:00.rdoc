@@ -1,0 +1,10 @@
+I feel almost done with this Challenge, I've been working on it for about 4-5 hours at this point. I seem to have met all of the challenge grading requirements and more. I always feel like I don't know when to stop, and might start doing unnecessary things. Who knows, maybe I'll get a better idea when I attend class tomorrow. 
+
+All I've done this morning is basically: 
+1. Further organize the CSS file, added comments. 
+2. Added comments in the HTML document to organize it. 
+3. Committed all to GitHub. 
+
+I still have to finish the README doc. I'll probably use the stuff I've written in this wiki and organize it better to show my thought process, issues and what I learned. 
+
+I still have a week until this is due so I will continue to visit it over the week and apply any new things that I've learned. 
